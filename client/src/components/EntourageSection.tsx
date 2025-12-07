@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
-import { Flame, FlowerIcon, Wine, Gift, Banknote, Search } from 'lucide-react';
+import { Flame, FlowerIcon, Wine, Gift, Banknote, Search, X } from 'lucide-react';
 import { Input } from '@/components/ui/input';
 
 interface Category {
@@ -146,15 +146,25 @@ const EntourageSection = () => {
           </p>
           
           <div className="relative max-w-md mx-auto mt-8">
-            <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground" />
+            <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground pointer-events-none" data-testid="icon-search" />
             <Input
               type="text"
               placeholder="Search for your name..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="pl-10 bg-white border-primary/30 focus:border-primary text-black placeholder:text-gray-600"
+              className="pl-10 pr-10 bg-white border-primary/30 focus:border-primary text-black placeholder:text-gray-600"
               data-testid="input-search-names"
             />
+            {searchQuery && (
+              <button
+                onClick={() => setSearchQuery('')}
+                className="absolute right-3 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground transition-colors"
+                data-testid="button-clear-search"
+                aria-label="Clear search"
+              >
+                <X className="w-5 h-5" />
+              </button>
+            )}
           </div>
         </motion.div>
 
