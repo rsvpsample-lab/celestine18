@@ -32,6 +32,7 @@ const MusicConsentPopup = ({ onConsent, isVisible }: MusicConsentPopupProps) => 
                 muted
                 playsInline
                 className="fixed inset-0 w-full h-full object-cover z-[100]"
+                style={{ filter: 'brightness(0.75)' }}
                 data-testid="background-video"
               />
             </motion.div>
