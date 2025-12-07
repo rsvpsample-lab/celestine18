@@ -141,7 +141,7 @@ const EntourageSection = () => {
           <h2 className="text-4xl md:text-5xl font-display font-light italic text-gold mb-4" data-testid="text-19-things-title">
             18 Things
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-lg max-w-2xl mx-auto text-[#26293a]">
             Celebrating with the special people in my life
           </p>
           
