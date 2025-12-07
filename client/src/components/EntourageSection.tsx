@@ -146,7 +146,7 @@ const EntourageSection = () => {
           </p>
           
           <div className="relative max-w-md mx-auto mt-8">
-            <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground pointer-events-none" data-testid="icon-search" />
+            <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-black pointer-events-none" data-testid="icon-search" />
             <Input
               type="text"
               placeholder="Search for your name..."
@@ -158,7 +158,7 @@ const EntourageSection = () => {
             {searchQuery && (
               <button
                 onClick={() => setSearchQuery('')}
-                className="absolute right-3 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground transition-colors"
+                className="absolute right-3 top-1/2 -translate-y-1/2 text-black hover:text-gray-700 transition-colors"
                 data-testid="button-clear-search"
                 aria-label="Clear search"
               >
