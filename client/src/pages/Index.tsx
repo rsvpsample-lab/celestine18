@@ -17,6 +17,7 @@ import Footer from '@/components/Footer';
 import CoverSection from '@/components/CoverSection';
 import InvitationRevealSection from '@/components/InvitationRevealSection';
 import MusicConsentPopup from '@/components/MusicConsentPopup';
+import VideoSection from '@/components/VideoSection';
 import { AnimationContext } from '@/contexts/AnimationContext';
 
 const Index = () => {
@@ -62,6 +63,7 @@ const Index = () => {
         <CountdownSection />
         <StorySection />
         <ScrollTriggeredTimeline />
+        <VideoSection />
         <VenueSection />
         <CoverSection
           imageUrl={cover1Image}
