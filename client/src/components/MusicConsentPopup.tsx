@@ -61,14 +61,16 @@ const MusicConsentPopup = ({ onConsent, isVisible }: MusicConsentPopupProps) => 
                       className="text-6xl md:text-7xl text-white text-center tracking-wide"
                       style={{ 
                         fontFamily: 'Boska, serif',
-                        fontWeight: 300
+                        fontWeight: 300,
+                        fontStyle: 'normal'
                       }}
                       data-testid="text-jessa-title"
                     >
                       <span 
                         style={{ 
                           display: 'inline-block',
-                          textShadow: '0 4px 20px rgba(0, 0, 0, 0.4), 0 2px 8px rgba(0, 0, 0, 0.3)'
+                          textShadow: '0 4px 20px rgba(0, 0, 0, 0.4), 0 2px 8px rgba(0, 0, 0, 0.3)',
+                          fontStyle: 'normal'
                         }}
                       >
                         KADISHA CELESTINE @ 18
