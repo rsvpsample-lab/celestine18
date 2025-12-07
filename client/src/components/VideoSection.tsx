@@ -6,6 +6,7 @@ const VideoSection = () => {
         <video
           src="https://res.cloudinary.com/dqfdl4wrd/video/upload/v1765117160/KC_Reels_1_rpinsn.mp4"
           autoPlay
+          muted
           loop
           controls
           playsInline
