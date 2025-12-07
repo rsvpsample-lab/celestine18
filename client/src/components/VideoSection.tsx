@@ -8,7 +8,6 @@ const VideoSection = () => {
           autoPlay
           muted
           loop
-          controls
           playsInline
           style={{
             display: 'block',
