@@ -10,7 +10,9 @@ const CountdownSection = () => {
   });
 
   useEffect(() => {
-    const targetDate = new Date('December 17, 2025 17:30:00').getTime();
+    // December 26, 2025 at 5:30 PM Philippine Time (UTC+8)
+    // 5:30 PM PHT = 9:30 AM UTC
+    const targetDate = new Date(Date.UTC(2025, 11, 26, 9, 30, 0)).getTime();
 
     const updateTimer = () => {
       const now = new Date().getTime();
