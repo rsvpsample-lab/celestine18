@@ -17,7 +17,7 @@ const categories: Category[] = [
     title: '18 Roses',
     icon: <FlowerIcon className="w-8 h-8" />,
     color: 'from-rose-400 to-pink-500',
-    description: 'symbolizes cherished moments and offer heartfelt support as Kadisha embarks towards new journey',
+    description: 'Symbolizes cherished moments and offer heartfelt support as Kadisha embarks towards new journey',
     names: [
       'Ethan Herc Contante',
       'Marjon Placido',
@@ -68,7 +68,7 @@ const categories: Category[] = [
     title: '18 Lanterns',
     icon: <Flame className="w-8 h-8" />,
     color: 'from-amber-400 to-orange-500',
-    description: 'reflects guidance, love and cherished memories in lighting Kadisha\'s path to adulthood',
+    description: 'Reflects guidance, love and cherished memories in lighting Kadisha\'s path to adulthood',
     names: [
       'Maxine Ingrid Merdegia',
       'Ethaniella Contante',
@@ -94,7 +94,7 @@ const categories: Category[] = [
     title: '18 Treasures',
     icon: <Gift className="w-8 h-8" />,
     color: 'from-emerald-400 to-teal-500',
-    description: 'symbolize gifts, each conveys a heartfelt wish and offering support as Kadisha steps into adulthood',
+    description: 'Symbolize gifts, each conveys a heartfelt wish and offering support as Kadisha steps into adulthood',
     names: [
       'Naomi Valenzona',
       'JB Balmadrid',
@@ -225,7 +225,7 @@ const CategoryCard = ({ category, index }: { category: Category; index: number }
               initial={{ opacity: 0, scale: 0.9 }}
               animate={inView ? { opacity: 1, scale: 1 } : {}}
               transition={{ duration: 0.4, delay: 0.2 + nameIndex * 0.03 }}
-              className="text-center p-3 rounded-xl bg-sky-50 hover-elevate transition-all duration-300"
+              className="text-center p-3 rounded-xl bg-purple-50 hover-elevate transition-all duration-300"
             >
               <span className="text-xs text-muted-foreground font-medium block mb-1">
                 {nameIndex + 1}
