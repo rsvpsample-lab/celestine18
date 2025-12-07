@@ -26,7 +26,7 @@ const MusicConsentPopup = ({ onConsent, isVisible }: MusicConsentPopupProps) => 
             >
               {/* Background video overlay */}
               <video
-                src="https://res.cloudinary.com/dkzhenfos/video/upload/v1765088781/Untitled_video_-_Made_with_Clipchamp_q8cpic.mp4"
+                src="https://res.cloudinary.com/dqfdl4wrd/video/upload/v1765115793/Castle_Color_Change_to_Purple_qagv6o.mp4"
                 autoPlay
                 loop
                 muted
