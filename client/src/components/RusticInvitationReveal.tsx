@@ -1,6 +1,7 @@
 import { Heart } from 'lucide-react';
-import flower1Image from '@assets/flower1_1759854441524.png';
-import flowerImage from '@assets/flower_1759854441531.png';
+
+// Decorative images
+const purpleRoseImage = 'https://res.cloudinary.com/dqfdl4wrd/image/upload/v1765117313/image-removebg-preview_zhsbdt.png';
 
 // Polaroid images
 const eleganceImage = 'https://res.cloudinary.com/dkzhenfos/image/upload/v1765088755/pre-debut6_kbdyuq.jpg';
@@ -36,25 +37,25 @@ const RusticInvitationReveal = ({ animationsEnabled }: RusticInvitationRevealPro
           
           {/* Decorative Flowers on Edges */}
           <img 
-            src={flower1Image} 
+            src={purpleRoseImage} 
             alt="" 
             className="absolute top-4 left-4 w-12 h-12 md:w-16 md:h-16 object-contain opacity-60 animate-float pointer-events-none"
             data-testid="decoration-flower-invitation-topleft"
           />
           <img 
-            src={flowerImage} 
+            src={purpleRoseImage} 
             alt="" 
             className="absolute top-4 right-4 w-12 h-12 md:w-16 md:h-16 object-contain opacity-60 animate-float-delayed pointer-events-none"
             data-testid="decoration-flower-invitation-topright"
           />
           <img 
-            src={flower1Image} 
+            src={purpleRoseImage} 
             alt="" 
             className="absolute bottom-4 left-4 w-12 h-12 md:w-16 md:h-16 object-contain opacity-60 animate-float-delayed pointer-events-none transform rotate-45"
             data-testid="decoration-flower-invitation-bottomleft"
           />
           <img 
-            src={flowerImage} 
+            src={purpleRoseImage} 
             alt="" 
             className="absolute bottom-4 right-4 w-12 h-12 md:w-16 md:h-16 object-contain opacity-60 animate-float pointer-events-none transform -rotate-12"
             data-testid="decoration-flower-invitation-bottomright"
