@@ -1,25 +1,27 @@
-import { motion } from 'framer-motion';
-
 const VideoSection = () => {
   return (
-    <motion.section 
-      className="w-full py-12 px-4 bg-white flex justify-center items-center"
-      initial={{ opacity: 0 }}
-      animate={{ opacity: 1 }}
-      transition={{ duration: 1 }}
-    >
-      <div className="w-full max-w-4xl">
+    <section className="bg-white relative w-full overflow-hidden">
+      {/* Full Width Media Container */}
+      <div className="relative w-screen left-1/2 -translate-x-1/2 overflow-hidden">
         <video
           src="https://res.cloudinary.com/dqfdl4wrd/video/upload/v1765117160/KC_Reels_1_rpinsn.mp4"
           autoPlay
           loop
           controls
           playsInline
-          className="w-full h-auto object-contain"
+          style={{
+            display: 'block',
+            width: '100%',
+            height: 'auto',
+            objectFit: 'contain',
+            objectPosition: 'center',
+            margin: 0,
+            padding: 0
+          }}
           data-testid="video-section"
         />
       </div>
-    </motion.section>
+    </section>
   );
 };
 
