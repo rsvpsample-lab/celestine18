@@ -57,7 +57,7 @@ const MusicConsentPopup = ({ onConsent, isVisible }: MusicConsentPopupProps) => 
                     animate={{ opacity: 1, scale: 1 }}
                     transition={{ duration: 0.6, delay: 0.2 }}
                   >
-                    <h1 
+                    <div 
                       className="text-6xl md:text-7xl text-white text-center tracking-wide"
                       style={{ 
                         fontFamily: 'Boska, serif',
@@ -73,7 +73,7 @@ const MusicConsentPopup = ({ onConsent, isVisible }: MusicConsentPopupProps) => 
                       >
                         KADISHA CELESTINE @ 18
                       </span>
-                    </h1>
+                    </div>
                   </motion.div>
 
                   {/* Decorative divider */}
