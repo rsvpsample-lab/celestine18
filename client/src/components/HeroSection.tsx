@@ -38,9 +38,6 @@ const HeroSection = ({ audioRef }: HeroSectionProps) => {
         data-testid="hero-image"
       />
       
-      {/* Overlay for better text readability */}
-      <div className="absolute inset-0 bg-black/40" />
-      
       {/* Content - Centered Names */}
       <div className="relative z-10 flex flex-col items-center justify-center text-center px-6">
         {/* Tagline */}
