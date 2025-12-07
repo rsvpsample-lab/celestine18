@@ -31,19 +31,27 @@ const RSVPSection = () => {
         {/* RSVP Button and Info */}
         <div className="flex flex-col items-center gap-8">
           {/* RSVP Button */}
-          <motion.a 
-            href="https://celestine-rsvp.replit.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 bg-primary text-white px-8 py-4 rounded-lg hover:bg-primary/90 transition-colors duration-200 shadow-md hover:shadow-lg text-lg font-semibold"
-            initial={{ opacity: 0, scale: 0.9 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.8, delay: 11.2 }}
-            data-testid="button-rsvp-link"
-          >
-            Fill out RSVP Form
-            <ArrowRight className="w-5 h-5" />
-          </motion.a>
+          <div className="relative">
+            <motion.a 
+              href="https://celestine-rsvp.replit.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 bg-primary text-white px-8 py-4 rounded-lg hover:bg-primary/90 transition-colors duration-200 shadow-md hover:shadow-lg text-lg font-semibold"
+              initial={{ opacity: 0, scale: 0.9 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.8, delay: 11.2 }}
+              data-testid="button-rsvp-link"
+            >
+              Fill out RSVP Form
+              <ArrowRight className="w-5 h-5" />
+            </motion.a>
+            <motion.div 
+              className="absolute -bottom-3 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-white to-transparent rounded-full"
+              initial={{ opacity: 0, scaleX: 0 }}
+              animate={{ opacity: 1, scaleX: 1 }}
+              transition={{ duration: 0.8, delay: 11.2 }}
+            />
+          </div>
 
           {/* Deadline Info */}
           <motion.div 
