@@ -1,7 +1,9 @@
 import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
+import { useState } from 'react';
 
 const RSVPSection = () => {
+  const [isHovering, setIsHovering] = useState(false);
   
   return (
     <motion.section 
@@ -41,9 +43,16 @@ const RSVPSection = () => {
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.8, delay: 11.2 }}
               data-testid="button-rsvp-link"
+              onMouseEnter={() => setIsHovering(true)}
+              onMouseLeave={() => setIsHovering(false)}
             >
               Fill out RSVP Form
-              <ArrowRight className="w-5 h-5" />
+              <motion.div
+                animate={{ x: isHovering ? 4 : 0 }}
+                transition={{ duration: 0.3 }}
+              >
+                <ArrowRight className="w-5 h-5" />
+              </motion.div>
             </motion.a>
             <motion.div 
               className="absolute -bottom-3 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-white to-transparent rounded-full"
