@@ -149,10 +149,10 @@ const EntourageSection = () => {
             <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground" />
             <Input
               type="text"
-              placeholder="Search for a name..."
+              placeholder="Search for your name..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="pl-10 bg-white border-primary/30 focus:border-primary"
+              className="pl-10 bg-white border-primary/30 focus:border-primary text-black placeholder:text-gray-600"
               data-testid="input-search-names"
             />
           </div>

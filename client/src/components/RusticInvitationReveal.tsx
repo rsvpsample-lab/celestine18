@@ -6,7 +6,7 @@ const purpleRoseImage = 'https://res.cloudinary.com/dqfdl4wrd/image/upload/v1765
 // Polaroid images
 const eleganceImage = 'https://res.cloudinary.com/dkzhenfos/image/upload/v1765088755/pre-debut6_kbdyuq.jpg';
 const graceImage = 'https://res.cloudinary.com/dkzhenfos/image/upload/v1765088756/pre-debut2_zvri3u.jpg';
-const dreamsImage = 'https://res.cloudinary.com/dkzhenfos/image/upload/v1765088755/pre-debut6_kbdyuq.jpg';
+const dreamsImage = 'https://res.cloudinary.com/dqfdl4wrd/image/upload/v1765115098/pre-debut2_hjwpbk.jpg';
 
 interface RusticInvitationRevealProps {
   animationsEnabled: boolean;
