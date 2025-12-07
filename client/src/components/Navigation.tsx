@@ -16,7 +16,7 @@ const Navigation = () => {
     { name: 'Countdown', href: '#countdown' },
     { name: 'My Story', href: '#story' },
     { name: 'Timeline', href: '#timeline' },
-    { name: '19 Things', href: '#19things' },
+    { name: '18 Things', href: '#18things' },
     { name: 'Venue', href: '#venue' },
     { name: 'Dress Code', href: '#dresscode' },
     { name: 'RSVP', href: '#rsvp' }

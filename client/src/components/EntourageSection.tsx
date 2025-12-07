@@ -129,7 +129,7 @@ const EntourageSection = () => {
   })).filter(category => category.names.length > 0);
 
   return (
-    <section id="19things" className="bg-background relative py-20" data-testid="section-entourage">
+    <section id="18things" className="bg-background relative py-20" data-testid="section-entourage">
       <div className="container mx-auto px-4">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
