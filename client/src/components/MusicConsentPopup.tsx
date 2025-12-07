@@ -58,15 +58,21 @@ const MusicConsentPopup = ({ onConsent, isVisible }: MusicConsentPopupProps) => 
                     transition={{ duration: 0.6, delay: 0.2 }}
                   >
                     <h1 
-                      className="text-6xl md:text-7xl font-light text-white text-center tracking-wide"
+                      className="text-6xl md:text-7xl text-white text-center tracking-wide"
                       style={{ 
                         fontFamily: 'Boska, serif',
-                        fontWeight: 300,
-                        textShadow: '0 4px 20px rgba(0, 0, 0, 0.4), 0 2px 8px rgba(0, 0, 0, 0.3)'
+                        fontWeight: 300
                       }}
                       data-testid="text-jessa-title"
                     >
-                      KADISHA CELESTINE @ 18
+                      <span 
+                        style={{ 
+                          display: 'inline-block',
+                          textShadow: '0 4px 20px rgba(0, 0, 0, 0.4), 0 2px 8px rgba(0, 0, 0, 0.3)'
+                        }}
+                      >
+                        KADISHA CELESTINE @ 18
+                      </span>
                     </h1>
                   </motion.div>
 
