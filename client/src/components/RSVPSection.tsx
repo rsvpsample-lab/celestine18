@@ -32,7 +32,7 @@ const RSVPSection = () => {
         <div className="flex flex-col items-center gap-8">
           {/* RSVP Button */}
           <motion.a 
-            href="https://celestine18-rsvp.replit.app"
+            href="https://celestine-rsvp.replit.app/"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-primary text-white px-8 py-4 rounded-lg hover:bg-primary/90 transition-colors duration-200 shadow-md hover:shadow-lg text-lg font-semibold"
