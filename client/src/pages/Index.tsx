@@ -46,7 +46,7 @@ const Index = () => {
         preload="auto"
         style={{ display: 'none' }}
         data-testid="background-audio"
-        src="https://res.cloudinary.com/dkzhenfos/video/upload/v1765088770/Mandy_Moore_Zachary_Levi_-_I_See_the_Light_From__Tangled__Sing-Along_ILRs2r6lcHY_kkyhb2.mp3"
+        src="https://res.cloudinary.com/dfwgaxnfx/video/upload/v1765159636/Lana_Del_Rey_-_Young_And_Beautiful_Lyrics_ixnvd9.mp3"
       />
 
       <MusicConsentPopup 
