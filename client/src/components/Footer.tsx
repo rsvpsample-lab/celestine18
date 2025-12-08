@@ -20,9 +20,10 @@ const Footer = () => {
           {/* Debut Celebrant */}
           <div>
             <h2 className="text-3xl sm:text-4xl mb-2 text-foreground" style={{ fontFamily: 'Boska, serif', fontWeight: 300 }}>
-              KADISHA CELESTINE
+              Kadisha Celestine
             </h2>
-            <p className="text-foreground text-lg">DECEMBER 26, 2025 FRIDAY PATIO LUISA</p>
+            <p className="text-foreground text-lg">December 26, 2025</p>
+            <p className="text-foreground text-lg">Patio Luisa</p>
             <p className="text-foreground text-lg">Imus, Cavite</p>
           </div>
 
@@ -53,7 +54,7 @@ const Footer = () => {
               With love and gratitude,
             </p>
             <p className="text-foreground" style={{ fontFamily: 'Boska, serif', fontWeight: 300 }}>
-              KADISHA CELESTINE
+              Kadisha Celestine
             </p>
           </div>
 
