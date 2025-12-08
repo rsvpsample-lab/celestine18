@@ -4,7 +4,7 @@ const VideoSection = () => {
       {/* Full Width Media Container */}
       <div className="relative w-screen left-1/2 -translate-x-1/2 overflow-hidden">
         <video
-          src="https://res.cloudinary.com/dqfdl4wrd/video/upload/v1765117160/KC_Reels_1_rpinsn.mp4"
+          src="https://res.cloudinary.com/dfwgaxnfx/video/upload/v1765164186/IMG_1080_kj0h2q.mp4"
           autoPlay
           muted
           loop
