@@ -38,7 +38,7 @@ const StorySection = () => {
         <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display text-center text-primary mb-3" data-testid="text-story-title">
           HER JOURNEY
         </h2>
-        <p className="text-center text-sm sm:text-base text-foreground/60 italic">Celebrating nineteen years of grace, growth, and dreams</p>
+        <p className="text-center text-sm sm:text-base text-foreground/60 italic">Celebrating eighteen years of grace, growth, and dreams</p>
       </motion.div>
       <div className="max-w-6xl mx-auto">
         <motion.div

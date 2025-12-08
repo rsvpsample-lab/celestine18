@@ -43,9 +43,7 @@ const DressCodeSection = () => {
             transition={{ duration: 0.8, ease: "easeOut", delay: 8.1 }}
           >
             <div>
-              <p className="text-base md:text-lg font-body text-foreground leading-relaxed font-semibold">
-                Semi-Formal/COCKTAIL DRESS
-              </p>
+              <p className="text-base md:text-lg font-body text-foreground leading-relaxed font-semibold">Semi-Formal/Cocktail dress</p>
               <p className="text-base md:text-lg font-body text-foreground leading-relaxed">
                 Preferably matching the colour palette below
               </p>
