@@ -101,9 +101,7 @@ const RusticInvitationReveal = ({ animationsEnabled }: RusticInvitationRevealPro
             <p 
               className="text-lg md:text-xl text-primary font-semibold tracking-wide mt-6"
               data-testid="text-hashtag"
-            >
-              #Kadisha@18
-            </p>
+            >#KadishaCelestine@18</p>
 
             {/* Stylized divider */}
             <div className="flex items-center justify-center gap-3 py-2">
@@ -132,7 +130,6 @@ const RusticInvitationReveal = ({ animationsEnabled }: RusticInvitationRevealPro
           </div>
         </div>
       </div>
-
       {/* Polaroid Photos */}
       <div className="relative z-10 flex flex-wrap items-center justify-center gap-8 max-w-6xl">
         {polaroids.map((polaroid, index) => (
