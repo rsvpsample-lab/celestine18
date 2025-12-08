@@ -46,7 +46,7 @@ const Index = () => {
         preload="auto"
         style={{ display: 'none' }}
         data-testid="background-audio"
-        src="https://res.cloudinary.com/dfwgaxnfx/video/upload/v1765159636/Lana_Del_Rey_-_Young_And_Beautiful_Lyrics_ixnvd9.mp3"
+        src="https://res.cloudinary.com/dfwgaxnfx/video/upload/v1765163839/How_Does_A_Moment_Last_Forever_Montmartre_From_Beauty_and_the_BeastAudio_Only_ggazqn.mp3"
       />
 
       <MusicConsentPopup 
