@@ -73,7 +73,7 @@ const RSVPSection = () => {
               Please respond on or before the deadline to help us finalize our guest list.
             </p>
             <p className="text-center">
-              <span className="font-body md:text-lg font-bold px-3 py-1 rounded whitespace-nowrap text-[12px] text-primary-foreground bg-primary">THE DEADLINE IS ON DECEMBER 15, 2025</span>
+              <span className="font-body md:text-lg font-bold px-3 py-1 rounded whitespace-nowrap text-[12px] text-primary-foreground bg-primary">THE DEADLINE IS ON DECEMBER 13, 2025</span>
             </p>
           </motion.div>
         </div>
