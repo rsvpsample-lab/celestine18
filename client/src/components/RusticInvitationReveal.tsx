@@ -101,7 +101,7 @@ const RusticInvitationReveal = ({ animationsEnabled }: RusticInvitationRevealPro
             <p 
               className="text-lg md:text-xl text-primary font-semibold tracking-wide mt-6"
               data-testid="text-hashtag"
-            >#KadishaCelestine@18</p>
+            >Kadisha Celestine @ 18</p>
 
             {/* Stylized divider */}
             <div className="flex items-center justify-center gap-3 py-2">
