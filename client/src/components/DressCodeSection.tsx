@@ -70,7 +70,6 @@ const DressCodeSection = () => {
                     style={{ backgroundColor: colorItem.color }}
                   ></div>
                   <p className="text-xs sm:text-sm font-semibold text-foreground mt-3">{colorItem.name}</p>
-                  <p className="text-xs text-foreground/60 mt-1">{colorItem.hex}</p>
                 </div>
               ))}
             </div>
@@ -86,10 +85,10 @@ const DressCodeSection = () => {
         >
           <div className="space-y-4">
             <p className="text-base md:text-lg font-body text-foreground leading-relaxed font-semibold">
-              KINDLY AVOID WEARING ANY SHADES OF PURPLE/VIOLET OR PINK
+              Kindly avoid wearing any shades of purple/violet or pink
             </p>
             <p className="text-base md:text-lg font-body text-foreground leading-relaxed font-semibold">
-              THESE COLORS ARE RESERVED FOR THE DEBUTANTE.
+              These colors are reserved for the debutante.
             </p>
           </div>
         </motion.div>

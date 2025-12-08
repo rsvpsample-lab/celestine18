@@ -56,7 +56,7 @@ const StorySection = () => {
 
             {/* Complete Story */}
             <div className="space-y-4 text-base text-foreground/90 leading-relaxed" data-testid="text-story-content">
-              <p>Eighteen years ago, a beautiful journey began. From her first steps to her first day of school, Kadisha celestine has graced our lives with joy, laughter, and endless love.</p>
+              <p>Eighteen years ago, a beautiful journey began. From her first steps to her first day of school, Kadisha Celestine has graced our lives with joy, laughter, and endless love.</p>
               
               <p>
                 Through the years, she has grown into a remarkable young woman — intelligent, compassionate, and full of dreams. Her kindness touches everyone she meets, and her determination inspires us every day.
